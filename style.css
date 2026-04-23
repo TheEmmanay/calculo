@@ -1,0 +1,235 @@
+:root {
+	--bg-1: #060a14;
+	--bg-2: #0d152a;
+	--surface: #121c35;
+	--surface-2: #0f172c;
+	--border: #2c3d67;
+	--text: #edf3ff;
+	--text-muted: #98a9d1;
+	--accent: #47e0c1;
+	--accent-strong: #14c4f0;
+	--danger-soft: #ff6b6b;
+	--shadow: 0 1.4vw 3.2vw rgba(0, 0, 0, 0.38);
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	min-height: 100vh;
+	display: grid;
+	place-items: center;
+	padding: 2.4vw;
+	color: var(--text);
+	font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+	background:
+		radial-gradient(circle at 10% 15%, rgba(71, 224, 193, 0.16), transparent 38%),
+		radial-gradient(circle at 84% 10%, rgba(20, 196, 240, 0.14), transparent 34%),
+		linear-gradient(130deg, var(--bg-1), var(--bg-2) 42%, #172344);
+}
+
+.app {
+	width: min(94vw, 82rem);
+	display: grid;
+	grid-template-columns: minmax(18rem, 30vw) 1fr;
+	gap: 1.2vw;
+	padding: 1.2vw;
+	border-radius: 1.2vw;
+	border: 1px solid var(--border);
+	background: linear-gradient(145deg, rgba(15, 23, 44, 0.82), rgba(18, 28, 53, 0.98));
+	box-shadow: var(--shadow);
+}
+
+
+.panel {
+	background: linear-gradient(165deg, rgba(18, 28, 53, 0.95), rgba(15, 23, 44, 0.88));
+	border: 1px solid rgba(152, 169, 209, 0.16);
+	border-radius: 1vw;
+	padding: 1.3vw;
+}
+
+.kicker {
+	margin: 0;
+	font-size: clamp(0.72rem, 0.75vw, 0.84rem);
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--accent);
+	font-weight: 700;
+}
+
+h1,
+h2 {
+	margin: 0;
+	font-size: clamp(1.6rem, 2.2vw, 2.2rem);
+	letter-spacing: 0.02em;
+	color: #f6f9ff;
+}
+
+h2 {
+	font-size: clamp(1.1rem, 1.35vw, 1.35rem);
+	margin-bottom: 0.9vw;
+}
+
+.subtitle {
+	margin: 0.7vw 0 1.3vw;
+	font-size: clamp(0.9rem, 0.95vw, 1rem);
+	line-height: 1.5;
+	color: var(--text-muted);
+}
+
+.controls {
+	display: grid;
+	align-content: start;
+	gap: 1vw;
+}
+
+.fields {
+	display: grid;
+	gap: 0.9vw;
+}
+
+label {
+	display: grid;
+	gap: 0.4vw;
+	font-size: clamp(0.86rem, 0.9vw, 0.95rem);
+	font-weight: 600;
+	color: #c6d4f7;
+}
+
+input,
+button {
+	width: 100%;
+	border: 1px solid var(--border);
+	border-radius: 0.65vw;
+	padding: 0.74vw 0.9vw;
+	font-size: clamp(0.95rem, 1.05vw, 1.05rem);
+	transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+input {
+	color: var(--text);
+	background: rgba(255, 255, 255, 0.04);
+}
+
+input::placeholder {
+	color: var(--text-muted);
+}
+
+input:focus {
+	outline: none;
+	border-color: var(--accent);
+	box-shadow: 0 0 0 0.18vw rgba(71, 224, 193, 0.25);
+}
+
+button {
+	cursor: pointer;
+	border: none;
+	margin-top: 0.35vw;
+	font-weight: 700;
+	letter-spacing: 0.01em;
+	color: #052928;
+	background: linear-gradient(135deg, var(--accent), var(--accent-strong) 85%);
+}
+
+button:hover {
+	transform: translateY(-0.08vw) scale(1.01);
+	box-shadow: 0 0.65vw 1.4vw rgba(20, 196, 240, 0.3);
+}
+
+button:active {
+	transform: translateY(0);
+}
+
+.chart {
+	display: grid;
+	align-content: start;
+}
+
+#grafica {
+	width: 100%;
+	height: auto;
+	aspect-ratio: 4 / 3;
+	border-radius: 0.8vw;
+	border: 1px solid rgba(71, 224, 193, 0.28);
+	background:
+		repeating-linear-gradient(
+			0deg,
+			rgba(152, 169, 209, 0.08) 0,
+			rgba(152, 169, 209, 0.08) 1px,
+			transparent 1px,
+			transparent 2.2vw
+		),
+		repeating-linear-gradient(
+			90deg,
+			rgba(152, 169, 209, 0.06) 0,
+			rgba(152, 169, 209, 0.06) 1px,
+			transparent 1px,
+			transparent 2.2vw
+		),
+		rgba(4, 9, 20, 0.78);
+}
+
+@media (max-width: 768px) {
+	body {
+		padding: 5vw;
+	}
+
+	.app {
+		width: 100%;
+		grid-template-columns: 1fr;
+		padding: 2.8vw;
+		border-radius: 4vw;
+		gap: 2.8vw;
+	}
+
+	.panel {
+		border-radius: 3.2vw;
+		padding: 4.4vw;
+	}
+
+	.kicker {
+		font-size: 3.05vw;
+	}
+
+	h1 {
+		font-size: clamp(1.45rem, 7vw, 1.95rem);
+	}
+
+	h2 {
+		font-size: clamp(1.05rem, 5vw, 1.35rem);
+		margin-bottom: 2.4vw;
+	}
+
+	.subtitle {
+		margin: 2.1vw 0 3.4vw;
+		font-size: clamp(0.9rem, 3.65vw, 1rem);
+	}
+
+	label {
+		gap: 1.2vw;
+		font-size: clamp(0.86rem, 3.4vw, 0.96rem);
+	}
+
+	.fields {
+		gap: 2.3vw;
+	}
+
+	input,
+	button {
+		border-radius: 2.8vw;
+		padding: 3.35vw 3.7vw;
+		font-size: clamp(0.95rem, 4vw, 1.08rem);
+	}
+
+	button:hover {
+		transform: none;
+		box-shadow: none;
+	}
+
+	#grafica {
+		border-radius: 2.8vw;
+		aspect-ratio: 1 / 1;
+	}
+}
