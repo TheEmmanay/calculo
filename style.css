@@ -30,6 +30,11 @@ body {
 		linear-gradient(130deg, var(--bg-1), var(--bg-2) 42%, #172344);
 }
 
+body.home {
+	place-items: start center;
+	padding-top: 4vw;
+}
+
 .app {
 	width: min(94vw, 82rem);
 	display: grid;
@@ -40,6 +45,12 @@ body {
 	border: 1px solid var(--border);
 	background: linear-gradient(145deg, rgba(15, 23, 44, 0.82), rgba(18, 28, 53, 0.98));
 	box-shadow: var(--shadow);
+}
+
+.landing {
+	width: min(94vw, 82rem);
+	display: grid;
+	gap: 1.2vw;
 }
 
 
@@ -147,6 +158,76 @@ button:active {
 	align-content: start;
 }
 
+.hero {
+	display: grid;
+	gap: 0.6vw;
+}
+
+.card-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+	gap: 1.2vw;
+}
+
+.module-card {
+	display: grid;
+	gap: 0.8vw;
+	min-height: 12rem;
+	padding: 1.4vw;
+	border-radius: 1vw;
+	border: 1px solid rgba(71, 224, 193, 0.18);
+	background: linear-gradient(160deg, rgba(18, 28, 53, 0.98), rgba(10, 15, 28, 0.9));
+	text-decoration: none;
+	color: inherit;
+	transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.module-card:hover {
+	transform: translateY(-0.15vw);
+	box-shadow: 0 1vw 2vw rgba(0, 0, 0, 0.24);
+	border-color: rgba(71, 224, 193, 0.4);
+}
+
+.module-card h2 {
+	margin: 0;
+	font-size: clamp(1.15rem, 1.4vw, 1.45rem);
+}
+
+.module-card p {
+	margin: 0;
+	color: var(--text-muted);
+	line-height: 1.5;
+}
+
+.module-tag {
+	justify-self: start;
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4rem;
+	padding: 0.35rem 0.7rem;
+	border-radius: 999px;
+	font-size: 0.75rem;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: #06181b;
+	background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+}
+
+.module-card--disabled {
+	opacity: 0.72;
+	border-style: dashed;
+	cursor: default;
+	pointer-events: none;
+}
+
+.result {
+	min-height: 1.4em;
+	margin: 0.5vw 0 0;
+	font-size: clamp(0.92rem, 0.98vw, 1rem);
+	color: #d7f8f0;
+}
+
 #grafica {
 	width: 100%;
 	height: auto;
@@ -176,6 +257,10 @@ button:active {
 		padding: 5vw;
 	}
 
+	body.home {
+		padding-top: 6vw;
+	}
+
 	.app {
 		width: 100%;
 		grid-template-columns: 1fr;
@@ -184,9 +269,29 @@ button:active {
 		gap: 2.8vw;
 	}
 
+	.landing {
+		width: 100%;
+		gap: 2.8vw;
+	}
+
 	.panel {
 		border-radius: 3.2vw;
 		padding: 4.4vw;
+	}
+
+	.hero {
+		gap: 2vw;
+	}
+
+	.card-grid {
+		gap: 3vw;
+	}
+
+	.module-card {
+		padding: 4.2vw;
+		border-radius: 3.2vw;
+		min-height: 10rem;
+		gap: 2vw;
 	}
 
 	.kicker {
@@ -224,6 +329,11 @@ button:active {
 	}
 
 	button:hover {
+		transform: none;
+		box-shadow: none;
+	}
+
+	.module-card:hover {
 		transform: none;
 		box-shadow: none;
 	}

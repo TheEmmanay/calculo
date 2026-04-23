@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculo Integral</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="app-page">
+    <main class="app">
+        <section class="panel controls">
+            <h1>Calculo Integral</h1>
+            <p class="subtitle">Configura la funcion y los limites para generar la aproximacion por particiones.</p>
+
+            <div class="fields">
+                <label>
+                    Funcion
+                    <input type="text" placeholder="Ej: x^2 + 3x - 1">
+                </label>
+                <label>
+                    Limite inferior
+                    <input type="text" placeholder="Ej: 0">
+                </label>
+                <label>
+                    Limite superior
+                    <input type="text" placeholder="Ej: 10">
+                </label>
+                <label>
+                    Numero de particiones
+                    <input type="text" placeholder="Ej: 100">
+                </label>
+            </div>
+
+            <button>Calcular</button>
+            <p class="result" id="resultado"></p>
+        </section>
+
+        <section class="panel chart">
+            <h2>Visualizacion</h2>
+            <canvas width="800" height="600" id="grafica"></canvas>
+        </section>
+    </main>
+    <script type="module" src="./app.js"></script>
+</body>
+</html>
