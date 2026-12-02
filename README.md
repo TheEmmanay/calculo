@@ -13,16 +13,4 @@ Plataforma web interactiva de **graficación y cálculo simbólico/numérico** d
 7. **Métodos Numéricos (Raíces):** Bisección, Newton-Raphson y Secante con tabla de iteraciones, error relativo y curva de convergencia.
 8. **EDO y Campo de Direcciones (RK4):** Campo de pendientes para $y' = f(x, y)$ y solución numérica mediante Runge-Kutta de 4to orden.
 
-## 🚀 Despliegue en Vercel
 
-1. Sube este repositorio a GitHub.
-2. En [Vercel](https://vercel.com), haz clic en **Add New Project** e importa el repositorio.
-3. Vercel detectará automáticamente **Vite** (`npm run build` -> `dist`) y aplicará las reglas de `vercel.json`.
-4. Haz clic en **Deploy**.
-
-## 💻 Desarrollo Local
-
-```bash
-npm install
-npm run dev
-```

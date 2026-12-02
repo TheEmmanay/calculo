@@ -157,9 +157,9 @@ export default function Surface3D() {
             <div className="result-box">
               <div className="result-label">Derivadas Parciales</div>
               <div className="result-value" style={{ fontSize: '0.86rem' }}>
-                <MathText tex={`\frac{\partial f}{\partial x} = ${gradData.dxTex}`} />
+                <MathText tex={`\\frac{\\partial f}{\\partial x} = ${gradData.dxTex}`} />
                 <br />
-                <MathText tex={`\frac{\partial f}{\partial y} = ${gradData.dyTex}`} />
+                <MathText tex={`\\frac{\\partial f}{\\partial y} = ${gradData.dyTex}`} />
               </div>
             </div>
 
